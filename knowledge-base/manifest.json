@@ -1,0 +1,283 @@
+{
+  "schemaVersion": "1.0.0",
+  "organization": "Dinas Kesehatan Daerah",
+  "generatedBy": "Tim Pengelola Pengetahuan Sobat Dinkes",
+  "documents": [
+    {
+      "id": "INT-SOP-001",
+      "title": "SOP Pengajuan Cuti Tahunan, Cuti Sakit, dan Cuti Alasan Penting ASN",
+      "category": "sop",
+      "accessMode": "INTERNAL",
+      "documentNumber": "SOP/DINKES/KP/014/2026",
+      "version": "2.0",
+      "effectiveDate": "2026-01-15",
+      "status": "Published",
+      "unit": "Subbagian Umum dan Kepegawaian",
+      "filePath": "internal/sop/sop-cuti-asn-v2.md",
+      "format": "md",
+      "updatedAt": "2026-02-01T08:30:00+07:00",
+      "summary": "Prosedur operasional standar pengajuan cuti ASN melalui sistem kepegawaian internal, batas waktu pengajuan, dan pejabat berwenang.",
+      "tags": [
+        "cuti",
+        "asn",
+        "kepegawaian",
+        "sop"
+      ],
+      "supersedes": "INT-SOP-001-V1"
+    },
+    {
+      "id": "INT-SOP-001-V1",
+      "title": "SOP Pengajuan Cuti ASN (Versi Lama)",
+      "category": "sop",
+      "accessMode": "INTERNAL",
+      "documentNumber": "SOP/DINKES/KP/014/2024",
+      "version": "1.0",
+      "effectiveDate": "2024-02-01",
+      "status": "Archived",
+      "unit": "Subbagian Umum dan Kepegawaian",
+      "filePath": "internal/sop/sop-cuti-asn-v1.md",
+      "format": "md",
+      "updatedAt": "2024-02-01T08:00:00+07:00",
+      "summary": "Versi lama prosedur pengajuan cuti manual sebelum digitalisasi kepegawaian 2026.",
+      "tags": [
+        "cuti",
+        "arsip"
+      ]
+    },
+    {
+      "id": "INT-REG-001",
+      "title": "Pedoman Disiplin Jam Kerja, Presensi Elektronik, dan WFA Terbatas ASN",
+      "category": "regulasi",
+      "accessMode": "INTERNAL",
+      "documentNumber": "KEP-KADINKES/800/042/2026",
+      "version": "1.2",
+      "effectiveDate": "2026-03-01",
+      "status": "Published",
+      "unit": "Subbagian Umum dan Kepegawaian",
+      "filePath": "internal/regulasi/peraturan-disiplin-jam-kerja-asn.md",
+      "format": "md",
+      "updatedAt": "2026-03-05T09:15:00+07:00",
+      "summary": "Ketentuan jam kerja hari Senin-Jumat, toleransi keterlambatan, presensi geofencing, serta sanksi disiplin internal.",
+      "tags": [
+        "disiplin",
+        "jam kerja",
+        "presensi",
+        "regulasi"
+      ]
+    },
+    {
+      "id": "INT-ADM-001",
+      "title": "Panduan Penyusunan Laporan Kinerja Instansi Pemerintah (LAKIP) dan Laporan Bulanan Program",
+      "category": "administrasi",
+      "accessMode": "INTERNAL",
+      "documentNumber": "PED/DINKES/REN/007/2026",
+      "version": "1.0",
+      "effectiveDate": "2026-01-10",
+      "status": "Published",
+      "unit": "Subbagian Perencanaan, Evaluasi, dan Pelaporan",
+      "filePath": "internal/administrasi/panduan-penyusunan-lakip-dinkes.md",
+      "format": "md",
+      "updatedAt": "2026-01-20T14:00:00+07:00",
+      "summary": "Tata cara penyusunan laporan kinerja triwulanan dan tahunan (LAKIP), struktur bab, dan tenggat penyerahan data bidang.",
+      "tags": [
+        "lakip",
+        "laporan",
+        "perencanaan",
+        "evaluasi"
+      ]
+    },
+    {
+      "id": "INT-TPL-001",
+      "title": "Template Nota Dinas, Telaahan Staf, dan Pengajuan SPPD",
+      "category": "template",
+      "accessMode": "INTERNAL",
+      "documentNumber": "TPL/DINKES/TU/003/2026",
+      "version": "1.1",
+      "effectiveDate": "2026-02-10",
+      "status": "Published",
+      "unit": "Subbagian Tata Usaha",
+      "filePath": "internal/template/template-nota-dinas-sppd.md",
+      "format": "md",
+      "updatedAt": "2026-02-12T10:20:00+07:00",
+      "summary": "Format baku penulisan Nota Dinas internal dan formulir rincian Surat Perintah Perjalanan Dinas (SPPD).",
+      "tags": [
+        "template",
+        "nota dinas",
+        "sppd",
+        "tata naskah"
+      ]
+    },
+    {
+      "id": "INT-ADM-002",
+      "title": "Rancangan Pedoman Pengajuan Kerja Lembur Tahun 2027 (Draft)",
+      "category": "administrasi",
+      "accessMode": "INTERNAL",
+      "documentNumber": "DRAFT/DINKES/KP/099/2026",
+      "version": "0.9",
+      "effectiveDate": "2027-01-01",
+      "status": "Draft",
+      "unit": "Subbagian Keuangan",
+      "filePath": "internal/administrasi/draft-pedoman-lembur-2027.md",
+      "format": "md",
+      "updatedAt": "2026-11-10T11:00:00+07:00",
+      "summary": "Dokumen rancangan yang belum disahkan sehingga tidak boleh digunakan dalam retrieval aktif.",
+      "tags": [
+        "lembur",
+        "draft"
+      ]
+    },
+    {
+      "id": "PUB-PEL-001",
+      "title": "Standar Pelayanan Penerbitan Rekomendasi Surat Izin Praktik (SIP) Tenaga Medis dan Tenaga Kesehatan",
+      "category": "pelayanan",
+      "accessMode": "PUBLIC",
+      "documentNumber": "SK-KADINKES/440/108/2026",
+      "version": "2.1",
+      "effectiveDate": "2026-02-01",
+      "status": "Published",
+      "unit": "Bidang Sumber Daya Kesehatan (SDK)",
+      "filePath": "public/pelayanan/layanan-surat-izin-praktik-nakes.md",
+      "format": "md",
+      "updatedAt": "2026-02-18T13:45:00+07:00",
+      "summary": "Persyaratan lengkap, alur pengajuan, waktu penyelesaian (5 hari kerja), dan ketentuan tarif gratis (Rp 0) untuk rekomendasi SIP.",
+      "tags": [
+        "sip",
+        "tenaga kesehatan",
+        "perizinan",
+        "pelayanan"
+      ]
+    },
+    {
+      "id": "PUB-PEL-002",
+      "title": "Standar Pelayanan Pengaduan Masyarakat, Kanal Resmi, dan Formulir Pengaduan",
+      "category": "pelayanan",
+      "accessMode": "PUBLIC",
+      "documentNumber": "SK-KADINKES/440/115/2026",
+      "version": "1.0",
+      "effectiveDate": "2026-01-20",
+      "status": "Published",
+      "unit": "Tim Pengelola Pengaduan dan Humas",
+      "filePath": "public/pelayanan/layanan-pengaduan-masyarakat.md",
+      "format": "md",
+      "updatedAt": "2026-01-25T10:00:00+07:00",
+      "summary": "Tata cara penyampaian pengaduan layanan kesehatan, SLA tindak lanjut, kontak resmi instansi, dan struktur formulir pengaduan.",
+      "tags": [
+        "pengaduan",
+        "kontak",
+        "humas",
+        "formulir"
+      ]
+    },
+    {
+      "id": "PUB-PEL-003",
+      "title": "Informasi Jam Operasional Layanan Publik dan Kontak Resmi Dinas Kesehatan",
+      "category": "pelayanan",
+      "accessMode": "PUBLIC",
+      "documentNumber": "PENG/DINKES/HUM/005/2026",
+      "version": "1.0",
+      "effectiveDate": "2026-01-05",
+      "status": "Published",
+      "unit": "Sekretariat Dinas Kesehatan",
+      "filePath": "public/pelayanan/jam-operasional-puskesmas-dan-kontak.txt",
+      "format": "txt",
+      "updatedAt": "2026-01-08T08:00:00+07:00",
+      "summary": "Jadwal loket pelayanan Dinas Kesehatan, layanan darurat PSC 119, alamat kantor, email resmi, dan hotline.",
+      "tags": [
+        "jam layanan",
+        "kontak",
+        "alamat",
+        "psc 119"
+      ]
+    },
+    {
+      "id": "PUB-REG-001",
+      "title": "Ketentuan Tarif dan Retribusi Pelayanan Laboratorium Kesehatan Daerah (Labkesda)",
+      "category": "regulasi",
+      "accessMode": "PUBLIC",
+      "documentNumber": "PERDA/04/2025-LAMP-KES",
+      "version": "1.0",
+      "effectiveDate": "2026-01-01",
+      "status": "Published",
+      "unit": "UPTD Laboratorium Kesehatan Daerah",
+      "filePath": "public/regulasi/perda-retribusi-layanan-labkesda.md",
+      "format": "md",
+      "updatedAt": "2026-01-12T09:00:00+07:00",
+      "summary": "Daftar resmi tarif retribusi pemeriksaan air bersih, makanan, uji klinis dasar, dan pembebasan biaya bagi program prioritas.",
+      "tags": [
+        "tarif",
+        "retribusi",
+        "labkesda",
+        "biaya"
+      ]
+    },
+    {
+      "id": "PUB-FAQ-001",
+      "title": "FAQ Pelayanan Publik Dinas Kesehatan (PIRT, Fogging DBD, Imunisasi, dan Surat Sehat)",
+      "category": "faq",
+      "accessMode": "PUBLIC",
+      "documentNumber": "FAQ/DINKES/001/2026",
+      "version": "1.3",
+      "effectiveDate": "2026-03-01",
+      "status": "Published",
+      "unit": "Bidang Kesehatan Masyarakat & P2P",
+      "filePath": "public/faq/faq-pelayanan-publik-dinkes.md",
+      "format": "md",
+      "updatedAt": "2026-03-10T15:30:00+07:00",
+      "summary": "Pertanyaan yang paling sering diajukan masyarakat terkait rekomendasi SPP-IRT, permohonan fogging DBD, imunisasi gratis, dan layanan publik lainnya.",
+      "tags": [
+        "faq",
+        "pirt",
+        "fogging",
+        "dbd",
+        "imunisasi"
+      ]
+    },
+    {
+      "id": "PUB-PEL-004",
+      "title": "Laporan Pelaksanaan Survei Kepuasan Masyarakat (SKM) Dinas Kesehatan Kabupaten Deli Serdang Tahun 2026",
+      "category": "pelayanan",
+      "accessMode": "PUBLIC",
+      "documentNumber": "LAP/DINKES-DS/SKM/2026",
+      "version": "1.0",
+      "effectiveDate": "2026-12-11",
+      "status": "Published",
+      "unit": "Dinas Kesehatan Kabupaten Deli Serdang",
+      "filePath": "public/pelayanan/laporan-skm-dinkes-deli-serdang-2026.md",
+      "format": "md",
+      "updatedAt": "2026-12-16T14:01:24+07:00",
+      "summary": "Laporan pelaksanaan SKM Dinas Kesehatan Kabupaten Deli Serdang Tahun 2026 melalui aplikasi Sukma Deli (580 responden, IKM 88,5 mutu A/Sangat Baik), analisis 9 unsur dan 9 jenis layanan, rencana tindak lanjut, serta evaluasi RTL periode sebelumnya.",
+      "tags": [
+        "skm",
+        "ikm",
+        "kepuasan masyarakat",
+        "deli serdang",
+        "sukma deli",
+        "pelayanan"
+      ]
+    }
+  ]
+}
+"id": "PUB-PEL-005",
+"title": "Laporan Tinjut Pengaduan Tahun 2025  Dinas Kesehatan Kabupaten Deli Serdang ",
+"category": "pelayanan",
+"accessMode": "PUBLIC",
+"documentNumber": "LAP/DINKES-DS/SKM/2026",
+"version": "1.0",
+"effectiveDate": "2026-12-11",
+"status": "Published",
+"unit": "Dinas Kesehatan Kabupaten Deli Serdang",
+"filePath": "public/pelayanan/Rekap tijut pengaduan tahun 2025.pdf",
+"format": "md",
+"updatedAt": "2026-12-16T14:01:24+07:00",
+"summary": "Rekap tijut pengaduan tahun 2025",
+"tags": [
+  "skm",
+  "ikm",
+  "kepuasan masyarakat",
+  "deli serdang",
+  "sukma deli",
+  "pelayanan"
+]
+}
+]
+}
