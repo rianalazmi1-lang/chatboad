@@ -257,27 +257,29 @@
     }
   ]
 }
-"id": "PUB-PEL-005",
-"title": "Laporan Tinjut Pengaduan Tahun 2025  Dinas Kesehatan Kabupaten Deli Serdang ",
-"category": "pelayanan",
-"accessMode": "PUBLIC",
-"documentNumber": "LAP/DINKES-DS/SKM/2026",
-"version": "1.0",
-"effectiveDate": "2026-12-11",
-"status": "Published",
-"unit": "Dinas Kesehatan Kabupaten Deli Serdang",
-"filePath": "public/pelayanan/Rekap tijut pengaduan tahun 2025.pdf",
-"format": "md",
-"updatedAt": "2026-12-16T14:01:24+07:00",
-"summary": "Rekap tijut pengaduan tahun 2025",
-"tags": [
-  "skm",
-  "ikm",
-  "kepuasan masyarakat",
-  "deli serdang",
-  "sukma deli",
-  "pelayanan"
-]
+
+{
+  "id": "PUB-PEL-005",
+  "title": "Laporan Tinjut Pengaduan Tahun 2025  Dinas Kesehatan Kabupaten Deli Serdang ",
+  "category": "pelayanan",
+  "accessMode": "PUBLIC",
+  "documentNumber": "LAP/DINKES-DS/SKM/2026",
+  "version": "1.0",
+  "effectiveDate": "2026-12-11",
+  "status": "Published",
+  "unit": "Dinas Kesehatan Kabupaten Deli Serdang",
+  "filePath": "public/pelayanan/Rekap tijut pengaduan tahun 2025.pdf",
+  "format": "md",
+  "updatedAt": "2026-12-16T14:01:24+07:00",
+  "summary": "Rekap tijut pengaduan tahun 2025",
+  "tags": [
+    "skm",
+    "ikm",
+    "kepuasan masyarakat",
+    "deli serdang",
+    "sukma deli",
+    "pelayanan"
+  ]
 }
 ]
 }
